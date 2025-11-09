@@ -1,0 +1,14 @@
+---
+:id: 309921758
+:submitters:
+- :name: Irwin Jiang
+  :email: irj11@pitt.edu
+- :name: Ed Xu
+  :email: ehx1@pitt.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2025-02-19 14:30:09.675940000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2025-02-19 06:30:09.675940000 Z
+:status: processed
+:score: 90.0
